@@ -1,0 +1,27 @@
+# Generated runtime caches
+cache/
+
+# Runtime data, saves, telemetry, and logs
+data/
+logs/
+
+# Compiled release binaries and third-party libraries
+*.exe
+*.dll
+*.pdb
+*.lib
+*.obj
+
+# Precompiled shader replacement artifacts
+bin/shader-replace/
+*.dxil
+*.views
+*.interface
+
+# Local/editor/OS metadata
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
